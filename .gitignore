@@ -1,0 +1,51 @@
+# SSH keys - security risk
+.ssh/id_rsa
+.ssh/id_rsa.pub
+.ssh/id_ed25519
+.ssh/id_ed25519.pub
+
+# Bash history
+.bash_history
+
+# Vim info
+.viminfo
+
+# VS Code Server
+.vscode-server/
+
+# Claude config with potential tokens
+.claude.json
+.claude.json.backup
+
+# Cache directories
+.cache/
+.vscode-server/
+
+# Wget history
+.wget-hsts
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# Build artifacts
+build/
+*.o
+*.so
+*.a
+
+# Compiled files
+*.pyc
+__pycache__/
+
+# Large binary files
+*.bin
+*.exe
+*.out
+
+# Large JSON configuration files that exceed GitHub limits
+Ascend/latest/data/tiling/Ascend310P/AIC_10_L1_SIZE_1024_repository_Ascend310P1_conv2d_forward.json
+Ascend/latest/data/tiling/Ascend310P/AIC_8_L1_SIZE_1024_repository_Ascend310P3_conv2d_forward.json

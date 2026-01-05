@@ -1,0 +1,125 @@
+2026-01-05T13:12:22.203Z [debug] [main] Safe constructing new CMakeProject instance
+2026-01-05T13:12:22.204Z [debug] [variant] Constructing VariantManager
+2026-01-05T13:12:22.205Z [debug] [main] Constructing new CMakeProject instance
+2026-01-05T13:12:22.206Z [debug] [main] Starting CMake Tools second-phase init
+2026-01-05T13:12:22.208Z [debug] [expand] expanded ${workspaceFolder}
+2026-01-05T13:12:22.268Z [debug] [kit] Reading kits file /data/home/zhangshuo/.local/share/CMakeTools/cmake-tools-kits.json
+2026-01-05T13:12:22.399Z [info] [kit] Successfully loaded 1 kits from /data/home/zhangshuo/.local/share/CMakeTools/cmake-tools-kits.json
+2026-01-05T13:12:22.427Z [debug] [kit] Not reading non-existent kits file: /data/home/zhangshuo/.vscode/cmake-kits.json
+2026-01-05T13:12:22.541Z [info] [variant] Loaded new set of variants
+2026-01-05T13:12:22.543Z [debug] [main] CMakeProject instance initialization complete.
+2026-01-05T13:12:26.118Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T13:19:59.846Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T13:24:13.607Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T08:12:39.504Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T08:15:01.452Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T08:15:02.251Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T08:32:35.350Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:04:05.731Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:07:41.803Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:20:56.978Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:21:04.635Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:34:27.454Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:40:35.002Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:49:23.701Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:49:24.370Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:57:13.416Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T09:58:28.594Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T10:02:49.143Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T10:04:23.383Z [debug] [main] Not starting CMake driver: no kit selected
+2026-01-05T10:06:05.175Z [debug] [main] Not starting CMake driver: no kit selected
+ [debug] [kit] Found 0 kits in directory undefined\msys64\mingw64\bin
+2025-12-29T09:10:37.580Z [debug] [kit] Skipping scan of not existing path undefined\msys64\clang32\bin
+2025-12-29T09:10:37.580Z [debug] [kit] Found 0 kits in directory undefined\msys64\clang32\bin
+2025-12-29T09:10:37.580Z [debug] [kit] Skipping scan of not existing path undefined\msys64\clang64\bin
+2025-12-29T09:10:37.581Z [debug] [kit] Found 0 kits in directory undefined\msys64\clang64\bin
+2025-12-29T09:10:37.581Z [debug] [kit] Skipping scan of not existing path undefined\msys64\clangarm64\bin
+2025-12-29T09:10:37.581Z [debug] [kit] Found 0 kits in directory undefined\msys64\clangarm64\bin
+2025-12-29T09:10:37.581Z [debug] [kit] Skipping scan of not existing path undefined\msys64\ucrt64\bin
+2025-12-29T09:10:37.581Z [debug] [kit] Found 0 kits in directory undefined\msys64\ucrt64\bin
+2025-12-29T09:10:37.584Z [debug] [kit] Found 0 kits in directory /usr/local/sbin
+2025-12-29T09:10:37.584Z [debug] [kit] Found 0 kits in directory /data/home/zhangshuo/.vscode-server/cli/servers/Stable-bf9252a2fb45be6893dd8870c0bf37e2e1766d61/server/bin/remote-cli
+2025-12-29T09:10:37.586Z [debug] [kit] Found 0 kits in directory /usr/local/bin
+2025-12-29T09:10:37.631Z [debug] [kit] Found 0 kits in directory /usr/sbin
+2025-12-29T09:10:37.631Z [debug] [kit] Found 0 kits in directory /usr/games
+2025-12-29T09:10:37.632Z [debug] [kit] Found 0 kits in directory /usr/local/games
+2025-12-29T09:10:37.667Z [debug] [kit] Found 0 kits in directory /sbin
+2025-12-29T09:10:37.671Z [debug] [kit] Testing GCC binary: /usr/bin/aarch64-linux-gnu-gcc
+2025-12-29T09:10:37.672Z [info] [proc] Executing command: /usr/bin/aarch64-linux-gnu-gcc -v
+2025-12-29T09:10:37.689Z [debug] [kit] Testing GCC binary: /usr/bin/aarch64-linux-gnu-gcc-11
+2025-12-29T09:10:37.690Z [info] [proc] Executing command: /usr/bin/aarch64-linux-gnu-gcc-11 -v
+2025-12-29T09:10:37.709Z [debug] [kit] Testing GCC binary: /usr/bin/c89-gcc
+2025-12-29T09:10:37.710Z [info] [proc] Executing command: /usr/bin/c89-gcc -v
+2025-12-29T09:10:37.720Z [debug] [kit] Testing GCC binary: /usr/bin/c99-gcc
+2025-12-29T09:10:37.721Z [info] [proc] Executing command: /usr/bin/c99-gcc -v
+2025-12-29T09:10:37.784Z [debug] [kit] Testing GCC binary: /usr/bin/gcc
+2025-12-29T09:10:37.785Z [info] [proc] Executing command: /usr/bin/gcc -v
+2025-12-29T09:10:37.795Z [debug] [kit] Testing GCC binary: /usr/bin/gcc-11
+2025-12-29T09:10:37.796Z [info] [proc] Executing command: /usr/bin/gcc-11 -v
+2025-12-29T09:10:37.886Z [debug] [kit] Testing GCC binary: /bin/aarch64-linux-gnu-gcc
+2025-12-29T09:10:37.887Z [info] [proc] Executing command: /bin/aarch64-linux-gnu-gcc -v
+2025-12-29T09:10:37.900Z [debug] [kit] Testing GCC binary: /bin/aarch64-linux-gnu-gcc-11
+2025-12-29T09:10:37.901Z [info] [proc] Executing command: /bin/aarch64-linux-gnu-gcc-11 -v
+2025-12-29T09:10:37.919Z [debug] [kit] Testing GCC binary: /bin/c89-gcc
+2025-12-29T09:10:37.920Z [info] [proc] Executing command: /bin/c89-gcc -v
+2025-12-29T09:10:37.930Z [debug] [kit] Testing GCC binary: /bin/c99-gcc
+2025-12-29T09:10:37.931Z [info] [proc] Executing command: /bin/c99-gcc -v
+2025-12-29T09:10:37.962Z [debug] [kit] Testing GCC binary: /bin/gcc
+2025-12-29T09:10:37.963Z [info] [proc] Executing command: /bin/gcc -v
+2025-12-29T09:10:37.984Z [debug] [kit] Testing GCC binary: /bin/gcc-11
+2025-12-29T09:10:37.984Z [info] [proc] Executing command: /bin/gcc-11 -v
+2025-12-29T09:10:38.102Z [debug] [kit] Detected GCC compiler: /bin/gcc-11
+2025-12-29T09:10:38.105Z [debug] [kit] Detected GCC compiler: /bin/gcc
+2025-12-29T09:10:38.108Z [debug] [kit] Detected GCC compiler: /bin/c99-gcc
+2025-12-29T09:10:38.111Z [debug] [kit] Detected GCC compiler: /bin/c89-gcc
+2025-12-29T09:10:38.114Z [debug] [kit] Detected GCC compiler: /bin/aarch64-linux-gnu-gcc-11
+2025-12-29T09:10:38.117Z [debug] [kit] Detected GCC compiler: /bin/aarch64-linux-gnu-gcc
+2025-12-29T09:10:38.120Z [debug] [kit] Detected GCC compiler: /usr/bin/gcc-11
+2025-12-29T09:10:38.123Z [debug] [kit] Detected GCC compiler: /usr/bin/gcc
+2025-12-29T09:10:38.126Z [debug] [kit] Detected GCC compiler: /usr/bin/c99-gcc
+2025-12-29T09:10:38.129Z [debug] [kit] Detected GCC compiler: /usr/bin/c89-gcc
+2025-12-29T09:10:38.131Z [debug] [kit] Detected GCC compiler: /usr/bin/aarch64-linux-gnu-gcc-11
+2025-12-29T09:10:38.134Z [debug] [kit] Detected GCC compiler: /usr/bin/aarch64-linux-gnu-gcc
+2025-12-29T09:10:38.160Z [debug] [kit] Testing GCC binary: /bin/c99-gcc
+2025-12-29T09:10:38.161Z [info] [proc] Executing command: /bin/c99-gcc -v
+2025-12-29T09:10:38.175Z [debug] [kit] Testing GCC binary: /bin/c89-gcc
+2025-12-29T09:10:38.176Z [info] [proc] Executing command: /bin/c89-gcc -v
+2025-12-29T09:10:38.188Z [debug] [kit] Testing GCC binary: /usr/bin/c99-gcc
+2025-12-29T09:10:38.189Z [info] [proc] Executing command: /usr/bin/c99-gcc -v
+2025-12-29T09:10:38.199Z [debug] [kit] Testing GCC binary: /usr/bin/c89-gcc
+2025-12-29T09:10:38.200Z [info] [proc] Executing command: /usr/bin/c89-gcc -v
+2025-12-29T09:10:38.218Z [debug] [kit] Detected GCC compiler: /usr/bin/c99-gcc
+2025-12-29T09:10:38.221Z [debug] [kit] Detected GCC compiler: /bin/c89-gcc
+2025-12-29T09:10:38.223Z [debug] [kit] Detected GCC compiler: /bin/c99-gcc
+2025-12-29T09:10:38.227Z [debug] [kit] Found 6 kits in directory /bin
+2025-12-29T09:10:38.231Z [debug] [kit] Detected GCC compiler: /usr/bin/c89-gcc
+2025-12-29T09:10:38.389Z [debug] [kit] Found 6 kits in directory /usr/bin
+2025-12-29T09:10:38.390Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.390Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.390Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.391Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.391Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.391Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.391Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.391Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.391Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.392Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.392Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.392Z [info] [kit] Found Kit (trusted): GCC 11.4.0 aarch64-linux-gnu
+2025-12-29T09:10:38.394Z [debug] [kitsController] Saving kits to /data/home/zhangshuo/.local/share/CMakeTools/cmake-tools-kits.json
+2025-12-29T09:10:38.394Z [debug] [kitsController] Saving new kits to /data/home/zhangshuo/.local/share/CMakeTools/cmake-tools-kits.json
+2025-12-29T09:10:43.441Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T09:12:17.740Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T09:12:18.563Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T09:57:15.232Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T09:57:46.101Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T09:57:57.935Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T09:58:09.443Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T09:59:21.482Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T10:04:44.733Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T10:04:45.786Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T10:04:46.351Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T10:04:47.132Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T10:04:47.867Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-29T10:04:48.466Z [debug] [main] Not starting CMake driver: no kit selected
+2025-12-30T18:49:16.931Z [debug] [extension] Deactivate CMakeTools

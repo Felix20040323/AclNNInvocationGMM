@@ -1,0 +1,32 @@
+[
+  {
+    "content": "检查 /data/home/zhangshuo 目录结构",
+    "status": "completed",
+    "activeForm": "检查目录结构中"
+  },
+  {
+    "content": "创建 .gitignore 排除不必要的文件",
+    "status": "completed",
+    "activeForm": "创建 .gitignore 中"
+  },
+  {
+    "content": "在 /data/home/zhangshuo 初始化 Git 仓库",
+    "status": "completed",
+    "activeForm": "初始化 Git 仓库中"
+  },
+  {
+    "content": "添加所有文件到 Git",
+    "status": "in_progress",
+    "activeForm": "添加文件到 Git 中"
+  },
+  {
+    "content": "创建初始提交",
+    "status": "pending",
+    "activeForm": "创建提交中"
+  },
+  {
+    "content": "推送到 GitHub",
+    "status": "pending",
+    "activeForm": "推送到 GitHub 中"
+  }
+]
